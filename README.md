@@ -123,4 +123,4 @@ accounting estimate, not an invoice).
 ## Links
 
 - Apart project page: https://apartresearch.com/sprints/projects/refusal-defenses-depend-on-the-recipient-legitimate-output-changes-without-demonstrated-gemini-safety-gains-arg4vgo2f7
-- Write-up: [POST LINK]
+- Write-up: https://www.lesswrong.com/posts/zuz3oSkxzNFrhuhBx/should-ai-agents-police-each-other-a-peer-s-no-stopped-one
