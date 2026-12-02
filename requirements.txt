@@ -1,0 +1,3 @@
+# Analysis only. Paid experiment runners use the Python standard library plus:
+scipy>=1.11
+numpy>=1.26

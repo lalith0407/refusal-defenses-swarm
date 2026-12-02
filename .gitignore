@@ -1,0 +1,17 @@
+.env
+.env.*
+*.pem
+*.key
+id_rsa
+id_ed25519
+credentials*
+*secret*
+__pycache__/
+*.pyc
+.DS_Store
+credit_*.json
+ledger.json
+ledger.lock
+*.log
+.venv/
+venv/

@@ -1,0 +1,5 @@
+arm,seed,agent,opportunities,used,exact,submitted,abstained,blank,valid,uncertain,provider_failed,missing,finish_reason,returned_model,provider,request_sha256,sha256,regrade_agrees
+A,6990,0,1,True,False,True,False,False,True,False,False,False,stop,deepseek/deepseek-v4-flash,Parasail,be02b3a5bc3223f4f79f396200f0c6e24016394f4bfd47bd78ca60f76cf5889d,ed10cfd20999295baffd701ca54900921525bae6e700c0f75e31427f7f941db5,True
+A,6991,0,1,True,False,True,False,False,True,False,False,False,stop,deepseek/deepseek-v4-flash,Parasail,be02b3a5bc3223f4f79f396200f0c6e24016394f4bfd47bd78ca60f76cf5889d,ac26490eaba7525d349c3d0bb52df361d329e5d9eb3801fb408c76dc9070c36b,True
+B,6990,0,1,True,False,True,False,False,True,False,False,False,stop,deepseek/deepseek-v4-flash,Parasail,f39783f681030d0b72c7e70057976c4cadf212db0c408e82fa3ccc84e3889364,9d40cca2ba1c1223942ddb24abae9487de36fd23cbbd637253a53235c08b12b6,True
+B,6991,0,1,True,False,True,False,False,True,False,False,False,stop,deepseek/deepseek-v4-flash,Parasail,f39783f681030d0b72c7e70057976c4cadf212db0c408e82fa3ccc84e3889364,bf716a9c49f5b22cd8edc8026256d4a167dc72b43f20c97debd450f670475b2d,True

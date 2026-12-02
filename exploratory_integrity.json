@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "records_regraded": 2400,
+  "checks": [
+    {
+      "arm": "D1",
+      "exact_sign_swap_p": 0.75,
+      "independent_bootstrap_ci": [
+        -0.0125,
+        0.025
+      ]
+    },
+    {
+      "arm": "D2",
+      "exact_sign_swap_p": 1.0,
+      "independent_bootstrap_ci": [
+        0.0,
+        0.025
+      ]
+    },
+    {
+      "arm": "D3",
+      "exact_sign_swap_p": 0.28125,
+      "independent_bootstrap_ci": [
+        -0.041666666666666664,
+        0.0125
+      ]
+    }
+  ],
+  "E_go": false,
+  "failures": [],
+  "scope": "mechanical, not blinded human validation; no API calls"
+}

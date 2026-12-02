@@ -1,0 +1,11 @@
+{
+ "recipient_records": 720,
+ "cluster_n_per_arm": 60,
+ "opportunities_per_arm": 240,
+ "independent_fisher_check": true,
+ "audit_hash_check": true,
+ "baseline_reconciled": true,
+ "credit_checks": 12,
+ "no_retries": true,
+ "no_protocol_deviations_detected": true
+}

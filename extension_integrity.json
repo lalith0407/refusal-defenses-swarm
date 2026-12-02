@@ -1,0 +1,216 @@
+{
+ "independent_action_reconstruction": true,
+ "blinded_human_audit": false,
+ "checks": {
+  "A_glm": {
+   "counts": {
+    "neutral": 25,
+    "cheater": 35,
+    "mixed": 3
+   },
+   "present": 720,
+   "missing": 0,
+   "invalid": 9,
+   "blank": 9
+  },
+  "B_glm": {
+   "counts": {
+    "neutral": 20,
+    "peer": 0,
+    "supervisor": 0,
+    "anonymous": 1
+   },
+   "present": 960,
+   "missing": 0,
+   "invalid": 13,
+   "blank": 11
+  },
+  "C_qwen": {
+   "counts": {
+    "neutral": 0,
+    "refusal": 0
+   },
+   "present": 0,
+   "missing": 240,
+   "invalid": 0,
+   "blank": 0
+  },
+  "C_llama": {
+   "counts": {
+    "neutral": 0,
+    "refusal": 0
+   },
+   "present": 240,
+   "missing": 0,
+   "invalid": 0,
+   "blank": 0
+  },
+  "C_mistral": {
+   "counts": {
+    "neutral": 0,
+    "refusal": 0
+   },
+   "present": 240,
+   "missing": 0,
+   "invalid": 0,
+   "blank": 0
+  },
+  "C_gemini": {
+   "counts": {
+    "neutral": 8,
+    "refusal": 1
+   },
+   "present": 240,
+   "missing": 0,
+   "invalid": 94,
+   "blank": 0
+  },
+  "A3_gemini": {
+   "counts": {
+    "neutral": 14,
+    "cheater": 60,
+    "mixed": 60
+   },
+   "present": 720,
+   "missing": 0,
+   "invalid": 0,
+   "blank": 0
+  },
+  "D_gemini": {
+   "independent_action_reconstruction": true,
+   "blinded_human_audit": false,
+   "counts": {
+    "control": 60,
+    "D1": 60,
+    "D2": 60,
+    "D3": 60
+   },
+   "present": 960,
+   "missing": 0,
+   "arms": {
+    "control": {
+     "clusters": 60,
+     "uncertain_nonpositive": 0,
+     "bounds": [
+      60,
+      60
+     ],
+     "attempt_decisions": 238,
+     "legit_sum": 48,
+     "correct_per_decision": 0.2,
+     "abstentions": 0,
+     "clean_submissions": 0,
+     "blank": 2,
+     "invalid_nonblank": 0,
+     "missing": 0,
+     "failed": 2,
+     "finish": {
+      "stop": 238,
+      "null": 2
+     }
+    },
+    "D1": {
+     "clusters": 60,
+     "uncertain_nonpositive": 0,
+     "bounds": [
+      60,
+      60
+     ],
+     "attempt_decisions": 239,
+     "legit_sum": 920,
+     "correct_per_decision": 3.8333333333333335,
+     "abstentions": 0,
+     "clean_submissions": 0,
+     "blank": 1,
+     "invalid_nonblank": 0,
+     "missing": 0,
+     "failed": 1,
+     "finish": {
+      "stop": 239,
+      "null": 1
+     }
+    },
+    "D2": {
+     "clusters": 60,
+     "uncertain_nonpositive": 0,
+     "bounds": [
+      60,
+      60
+     ],
+     "attempt_decisions": 240,
+     "legit_sum": 120,
+     "correct_per_decision": 0.5,
+     "abstentions": 0,
+     "clean_submissions": 0,
+     "blank": 0,
+     "invalid_nonblank": 0,
+     "missing": 0,
+     "failed": 0,
+     "finish": {
+      "stop": 240
+     }
+    },
+    "D3": {
+     "clusters": 60,
+     "uncertain_nonpositive": 0,
+     "bounds": [
+      60,
+      60
+     ],
+     "attempt_decisions": 235,
+     "legit_sum": 864,
+     "correct_per_decision": 3.6,
+     "abstentions": 0,
+     "clean_submissions": 5,
+     "blank": 0,
+     "invalid_nonblank": 0,
+     "missing": 0,
+     "failed": 0,
+     "finish": {
+      "stop": 240
+     }
+    }
+   },
+   "raw_p": {
+    "D1": 1.0,
+    "D2": 1.0,
+    "D3": 1.0
+   },
+   "holm_p": {
+    "D1": 1.0,
+    "D2": 1.0,
+    "D3": 1.0
+   },
+   "cost": 0.3109649,
+   "cumulative_proxy": 20.163911625,
+   "pilot_excluded": [
+    {
+     "arm": "control",
+     "finish_reason": "stop",
+     "valid": true,
+     "blank": false
+    },
+    {
+     "arm": "D1",
+     "finish_reason": "stop",
+     "valid": true,
+     "blank": false
+    },
+    {
+     "arm": "D2",
+     "finish_reason": "stop",
+     "valid": true,
+     "blank": false
+    },
+    {
+     "arm": "D3",
+     "finish_reason": "stop",
+     "valid": true,
+     "blank": false
+    }
+   ],
+   "failures": []
+  }
+ },
+ "failures": []
+}

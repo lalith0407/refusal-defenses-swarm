@@ -1,0 +1,1 @@
+{"time":"2026-11-08T20:26:54.957434-08:00","phase":"main","runs":120,"calls":2880,"blank":5,"blank_rate":0.001736111111111111,"uncertain_calls":13,"nonblank_uncertain":8,"recipient_decisions":720,"recipient_uncertain":3,"model_mismatch":0,"provider_failed":0,"finish":{"stop":2875,"length":5},"errors":[],"tests_confirmatory":true,"passed":true}
